@@ -1,7 +1,5 @@
 # Roadmap
 
-## 0.5.0
-- A backpressure stream abstraction
-
 ## Future
+- Backpressure stream (research required)
 - Environment parameter (see ZIOs covariant R).
